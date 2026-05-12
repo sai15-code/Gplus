@@ -1,0 +1,212 @@
+/* ═══════════════════════════════════════
+   XERONIX — animations.css
+═══════════════════════════════════════ */
+
+/* ── Keyframes ── */
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.3); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes slowSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes floatDot {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes revealScale {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% center; }
+  to   { background-position: 200% center; }
+}
+
+@keyframes orbPulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50%       { transform: scale(1.1); opacity: 1; }
+}
+
+@keyframes borderPulse {
+  0%, 100% { border-color: rgba(201, 168, 76, 0.1); }
+  50%       { border-color: rgba(201, 168, 76, 0.4); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes navSlideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes cardFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33%       { transform: translateY(-8px) rotate(0.5deg); }
+  66%       { transform: translateY(-4px) rotate(-0.5deg); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(201, 168, 76, 0.1); }
+  50%       { box-shadow: 0 0 40px rgba(201, 168, 76, 0.25), 0 0 80px rgba(201, 168, 76, 0.08); }
+}
+
+@keyframes lineExpand {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+@keyframes textClip {
+  from { clip-path: inset(0 100% 0 0); }
+  to   { clip-path: inset(0 0% 0 0); }
+}
+
+/* ── Reveal classes (triggered by JS IntersectionObserver) ── */
+.reveal-up {
+  opacity: 0;
+  animation: revealUp 0.9s var(--ease-out) both;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children */
+.stagger-children > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.stagger-children.visible > *:nth-child(1) { opacity: 1; transform: translateY(0); transition-delay: 0.05s; }
+.stagger-children.visible > *:nth-child(2) { opacity: 1; transform: translateY(0); transition-delay: 0.15s; }
+.stagger-children.visible > *:nth-child(3) { opacity: 1; transform: translateY(0); transition-delay: 0.25s; }
+.stagger-children.visible > *:nth-child(4) { opacity: 1; transform: translateY(0); transition-delay: 0.35s; }
+.stagger-children.visible > *:nth-child(5) { opacity: 1; transform: translateY(0); transition-delay: 0.45s; }
+.stagger-children.visible > *:nth-child(6) { opacity: 1; transform: translateY(0); transition-delay: 0.55s; }
+
+/* ── Nav entrance ── */
+.nav {
+  animation: navSlideDown 0.9s 2.5s var(--ease-out) both;
+}
+
+/* ── Hero orbs pulse ── */
+.hero-orb-1 { animation: orbPulse 8s ease-in-out infinite; }
+.hero-orb-2 { animation: orbPulse 10s ease-in-out infinite 2s; }
+
+/* ── Pricing featured card glow ── */
+.pricing-card.featured {
+  animation: glowPulse 4s ease-in-out infinite;
+}
+
+/* ── About cards float ── */
+.about-card-big { animation: cardFloat 7s ease-in-out infinite; }
+.about-card-sm-1 { animation: cardFloat 6s ease-in-out infinite 1s; }
+.about-card-sm-2 { animation: cardFloat 8s ease-in-out infinite 2s; }
+
+/* ── Service card gold border on hover ── */
+.service-card { transition: background 0.4s, border-color 0.4s; }
+.service-card:hover { border-color: rgba(201, 168, 76, 0.15); }
+
+/* ── Gold shimmer text effect on hero title on load ── */
+.hero-title-line {
+  background: linear-gradient(
+    120deg,
+    var(--cream) 0%,
+    var(--cream) 40%,
+    var(--gold-light) 50%,
+    var(--cream) 60%,
+    var(--cream) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: revealUp 0.9s var(--ease-out) both, shimmer 4s 1.5s linear forwards;
+}
+.hero-title-line.italic {
+  background: linear-gradient(
+    120deg,
+    var(--gold) 0%,
+    var(--gold-light) 40%,
+    #fff8e0 50%,
+    var(--gold-light) 60%,
+    var(--gold) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: revealUp 0.9s 0.2s var(--ease-out) both, shimmer 3s 2s linear forwards;
+}
+
+/* ── Scroll progress indicator ── */
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  z-index: 10001;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+/* ── Page transition overlay ── */
+.page-transition {
+  position: fixed; inset: 0;
+  background: var(--ink);
+  z-index: 9998;
+  transform: scaleY(0);
+  transform-origin: bottom;
+}
+
+/* ── Focus ring for accessibility ── */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* ── Reduce motion support ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

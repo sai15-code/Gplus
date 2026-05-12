@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPLUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+  <!-- ══ LOADER ══ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">GPLUS</div>
+      <div class="loader-bar"><span></span></div>
+      <div class="loader-count" id="loaderCount">0%</div>
+    </div>
+  </div>
+
+  <!-- ══ NOISE OVERLAY ══ -->
+  <div class="noise"></div>
+
+  <!-- ══ NAV ══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="nav-logo-x">G</span>PLUS-ENTERPRISES
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#shop" class="nav-link">Shop</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Order Now</a>
+    <button class="nav-hamburger" id="hamburger">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ MOBILE MENU ══ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#shop" class="mobile-link">Shop</a></li>
+      <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">Print Services, Printers & Machines</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line reveal-up" style="animation-delay:.1s">Every Page.</span>
+        <span class="hero-title-line italic reveal-up" style="animation-delay:.2s">A Masterpiece.</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="animation-delay:.35s">
+        Professional xerox, printing &amp; document services — <br />crafted with precision, delivered with elegance.
+      </p>
+      <div class="hero-actions reveal-up" style="animation-delay:.5s">
+        <a href="#services" class="btn-primary">Explore Services</a>
+        <a href="#contact" class="btn-ghost">Get a Quote</a>
+      </div>
+    </div>
+
+    <div class="hero-stats reveal-up" style="animation-delay:.65s">
+      <div class="stat">
+        <span class="stat-number" data-target="15000">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Pages Daily</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number" data-target="4200">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number" data-target="12">0</span><span class="stat-suffix">yrs</span>
+        <span class="stat-label">Excellence</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE ══ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Xerox</span><span class="dot">✦</span>
+      <span>Printing</span><span class="dot">✦</span>
+      <span>Scanning</span><span class="dot">✦</span>
+      <span>Binding</span><span class="dot">✦</span>
+      <span>Lamination</span><span class="dot">✦</span>
+      <span>Documents</span><span class="dot">✦</span>
+      <span>Xerox</span><span class="dot">✦</span>
+      <span>Printing</span><span class="dot">✦</span>
+      <span>Scanning</span><span class="dot">✦</span>
+      <span>Binding</span><span class="dot">✦</span>
+      <span>Lamination</span><span class="dot">✦</span>
+      <span>Documents</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ══ SERVICES ══ -->
+  <section class="services section" id="services">
+    <div class="section-label">— What We Do</div>
+    <h2 class="section-title">Our <em>Services</em></h2>
+    <p class="section-sub">From a single page to bulk orders — we handle it all with studio-level care.</p>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="6" width="32" height="36" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M14 16h20M14 22h20M14 28h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h3>Xerox &amp; Copying</h3>
+        <p>Black &amp; white and colour copies at lightning speed. Single page to bulk runs — razor-sharp every time.
+        </p>
+        <div class="service-tag">From ₹1/page</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+      <div class="service-card featured">
+        <div class="service-number">02</div>
+        <div class="service-badge">Popular</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="12" width="36" height="28" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M14 12V8a2 2 0 012-2h16a2 2 0 012 2v4" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="24" cy="28" r="6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M35 18h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <h3>Digital Printing</h3>
+        <p>Vivid colour, professional paper stock. Brochures, flyers, banners &amp; marketing collateral with premium
+          finish.</p>
+        <div class="service-tag">From ₹5/page</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M6 18h36M18 18v24" stroke="currentColor" stroke-width="1.5" />
+            <path d="M26 26l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3>Scanning</h3>
+        <p>High-resolution document scanning to PDF or image. Delivered instantly to your email or USB.</p>
+        <div class="service-tag">From ₹3/page</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">04</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="4" width="28" height="40" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10 10h28M10 38h28" stroke="currentColor" stroke-width="1.5" />
+            <path d="M18 4v44M30 4v44" stroke="currentColor" stroke-width="1.5" opacity=".3" />
+          </svg>
+        </div>
+        <h3>Binding</h3>
+        <p>Spiral, comb, thermal &amp; hardcover binding. Give your documents a polished, professional look.</p>
+        <div class="service-tag">From ₹20/doc</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">05</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="10" width="36" height="28" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M6 18h36M6 30h36" stroke="currentColor" stroke-width="1.5" opacity=".4" />
+            <path d="M16 10v28M32 10v28" stroke="currentColor" stroke-width="1.5" opacity=".4" />
+          </svg>
+        </div>
+        <h3>Lamination</h3>
+        <p>Gloss, matte &amp; anti-glare lamination in A4, A3 &amp; custom sizes. Protect what matters most.</p>
+        <div class="service-tag">From ₹10/page</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">06</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 6L6 18v24h36V18L24 6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <rect x="18" y="28" width="12" height="14" rx="1" stroke="currentColor" stroke-width="1.5" />
+            <path d="M20 24h8M20 20h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".5" />
+          </svg>
+        </div>
+        <h3>Bulk Orders</h3>
+        <p>Offices, colleges, events — we handle volume with dedicated pricing, quick turnaround &amp; delivery options.
+        </p>
+        <div class="service-tag">Custom pricing</div>
+        <div class="service-arrow">→</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ ABOUT STRIP ══ -->
+  <section class="about section" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-label">— Our Story</div>
+        <h2 class="section-title">Print is not dead.<br /><em>It evolved.</em></h2>
+        <p class="about-body">
+          Since 2012, XERONIX has been the most trusted print studio in the city. We combine industrial-grade machines
+          with artisan attention to detail — because every document you print carries your name.
+        </p>
+        <p class="about-body">
+          We serve students, professionals, startups and enterprises — with the same obsessive commitment to quality for
+          every single page.
+        </p>
+        <a href="#contact" class="btn-primary">Meet Us</a>
+      </div>
+      <div class="about-right">
+        <div class="about-visual">
+          <div class="about-card-big">
+            <div class="about-card-icon">🖨️</div>
+            <div class="about-card-text">
+              <strong>HP &amp; Canon Pro</strong>
+              <span>Industrial Machines</span>
+            </div>
+          </div>
+          <div class="about-card-sm about-card-sm-1">
+            <div class="about-card-icon">⚡</div>
+            <div class="about-card-text">
+              <strong>Same-Day</strong>
+              <span>Express Ready</span>
+            </div>
+          </div>
+          <div class="about-card-sm about-card-sm-2">
+            <div class="about-card-icon">🏆</div>
+            <div class="about-card-text">
+              <strong>ISO Certified</strong>
+              <span>Quality Standard</span>
+            </div>
+          </div>
+          <div class="about-ring"></div>
+          <div class="about-dot about-dot-1"></div>
+          <div class="about-dot about-dot-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PRICING ══ -->
+  <section class="pricing section" id="pricing">
+    <div class="section-label">— Transparent Rates</div>
+    <h2 class="section-title">Simple <em>Pricing</em></h2>
+    <p class="section-sub">No hidden charges. What you see is what you pay.</p>
+
+    <div class="pricing-grid">
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Basic</div>
+        <div class="pricing-price">₹1 <span>/page</span></div>
+        <ul class="pricing-features">
+          <li>✦ B&amp;W Xerox</li>
+          <li>✦ A4 Size</li>
+          <li>✦ Standard Paper</li>
+          <li>✦ Walk-in Ready</li>
+          <li class="dim">✦ Colour Print</li>
+          <li class="dim">✦ Priority Queue</li>
+        </ul>
+        <a href="#contact" class="btn-ghost full">Get Started</a>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Best Value</div>
+        <div class="pricing-tier">Studio</div>
+        <div class="pricing-price">₹5 <span>/page</span></div>
+        <ul class="pricing-features">
+          <li>✦ Colour Printing</li>
+          <li>✦ A4 / A3 Size</li>
+          <li>✦ Glossy / Matte</li>
+          <li>✦ Priority Service</li>
+          <li>✦ Digital Delivery</li>
+          <li class="dim">✦ Dedicated Rep</li>
+        </ul>
+        <a href="#contact" class="btn-primary full">Get Started</a>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-tier">Enterprise</div>
+        <div class="pricing-price">Custom</div>
+        <ul class="pricing-features">
+          <li>✦ Bulk Volume</li>
+          <li>✦ All Sizes</li>
+          <li>✦ Premium Stock</li>
+          <li>✦ Dedicated Rep</li>
+          <li>✦ Pickup &amp; Delivery</li>
+          <li>✦ Monthly Invoice</li>
+        </ul>
+        <a href="#contact" class="btn-ghost full">Contact Us</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ SHOP ══ -->
+  <section class="shop section" id="shop">
+    <div class="section-label">— Buy Equipment</div>
+    <h2 class="section-title">Printers &amp; <em>Machines</em></h2>
+    <p class="section-sub">Professional-grade printing machines for offices, studios &amp; institutions — sourced, serviced &amp; delivered.</p>
+
+    <!-- Filter Tabs -->
+    <div class="shop-filters">
+      <button class="shop-filter active" data-filter="all">All</button>
+      <button class="shop-filter" data-filter="laser">Laser Printers</button>
+      <button class="shop-filter" data-filter="inkjet">Inkjet Printers</button>
+      <button class="shop-filter" data-filter="multifunction">Multifunction</button>
+      <button class="shop-filter" data-filter="large">Large Format</button>
+    </div>
+
+    <div class="shop-grid" id="shopGrid">
+
+      <div class="product-card" data-category="laser">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=500&q=80" alt="HP LaserJet Pro" loading="lazy" />
+          <div class="product-badge-wrap"><span class="product-badge">Bestseller</span></div>
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('HP LaserJet Pro M404dn')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Laser Printer</div>
+          <h3 class="product-name">HP LaserJet Pro M404dn</h3>
+          <p class="product-desc">40 ppm mono, duplex, network ready. Ideal for high-volume office use.</p>
+          <div class="product-footer">
+            <div class="product-price">₹22,500</div>
+            <button class="product-cta" onclick="enquireProduct('HP LaserJet Pro M404dn')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="multifunction">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Canon MF Multifunction" loading="lazy" />
+          <div class="product-badge-wrap"><span class="product-badge gold">Popular</span></div>
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('Canon imageCLASS MF445dw')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Multifunction</div>
+          <h3 class="product-name">Canon imageCLASS MF445dw</h3>
+          <p class="product-desc">Print, scan, copy &amp; fax. 38 ppm, Wi-Fi, duplex — perfect all-in-one.</p>
+          <div class="product-footer">
+            <div class="product-price">₹34,000</div>
+            <button class="product-cta" onclick="enquireProduct('Canon imageCLASS MF445dw')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="inkjet">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=500&q=80" alt="Epson EcoTank Inkjet" loading="lazy" />
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('Epson EcoTank L6290')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Inkjet Printer</div>
+          <h3 class="product-name">Epson EcoTank L6290</h3>
+          <p class="product-desc">Ultra-low cost per page, 4-colour tank, A4, Wi-Fi duplex. Studio favourite.</p>
+          <div class="product-footer">
+            <div class="product-price">₹18,999</div>
+            <button class="product-cta" onclick="enquireProduct('Epson EcoTank L6290')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="large">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?w=500&q=80" alt="Large Format Printer" loading="lazy" />
+          <div class="product-badge-wrap"><span class="product-badge">New</span></div>
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('Epson SureColor SC-T3130')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Large Format</div>
+          <h3 class="product-name">Epson SureColor SC-T3130</h3>
+          <p class="product-desc">24" wide format, CAD &amp; poster printing, vivid colour precision up to A1.</p>
+          <div class="product-footer">
+            <div class="product-price">₹78,000</div>
+            <button class="product-cta" onclick="enquireProduct('Epson SureColor SC-T3130')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="laser">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=500&q=80&sat=-80&brightness=1.1" alt="Brother Laser Printer" loading="lazy" style="filter:grayscale(20%) brightness(1.05)" />
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('Brother HL-L2321D')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Laser Printer</div>
+          <h3 class="product-name">Brother HL-L2321D</h3>
+          <p class="product-desc">Compact, fast mono laser with duplex. 30 ppm — ideal for small offices.</p>
+          <div class="product-footer">
+            <div class="product-price">₹9,500</div>
+            <button class="product-cta" onclick="enquireProduct('Brother HL-L2321D')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="multifunction">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1544731612-de7f96afe55f?w=500&q=80" alt="Xerox WorkCentre" loading="lazy" />
+          <div class="product-badge-wrap"><span class="product-badge gold">Enterprise</span></div>
+          <div class="product-overlay">
+            <button class="product-enquire" onclick="enquireProduct('Xerox WorkCentre 6515')">Enquire Now ✦</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Multifunction</div>
+          <h3 class="product-name">Xerox WorkCentre 6515</h3>
+          <p class="product-desc">Colour MFP, 35 ppm, touchscreen, cloud connect — enterprise powerhouse.</p>
+          <div class="product-footer">
+            <div class="product-price">₹52,000</div>
+            <button class="product-cta" onclick="enquireProduct('Xerox WorkCentre 6515')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="shop-cta-wrap">
+      <p class="shop-cta-note">Don't see what you need? We source any brand — just ask.</p>
+      <a href="#contact" class="btn-primary">Request Custom Machine ✦</a>
+    </div>
+
+    <!-- Enquiry Toast -->
+    <div class="shop-toast" id="shopToast"></div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="testimonials section">
+    <div class="section-label">— What Clients Say</div>
+    <h2 class="section-title">Loved by <em>Thousands</em></h2>
+
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Fastest xerox service in town. Handed 500 pages in the morning and picked up by noon. Absolutely
+            flawless."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AK</div>
+            <div>
+              <strong>Arun Kumar</strong>
+              <span>College Student</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"We use XERONIX for all our office printing. Professional, reliable, and the colour quality is
+            exceptional."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>HR Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Got my thesis bound here. The spiral binding is perfect and it's ready in 10 minutes. Best in the city!"
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">RM</div>
+            <div>
+              <strong>Ravi Menon</strong>
+              <span>Research Scholar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Their bulk event printing saved our launch day. 2000 brochures, overnight. Truly a lifesaver!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">NK</div>
+            <div>
+              <strong>Nisha Krishnan</strong>
+              <span>Event Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Scanned 200 old documents, crisp and clear PDFs delivered to my email within an hour. Phenomenal!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">VR</div>
+            <div>
+              <strong>Vijay Rajan</strong>
+              <span>Advocate</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section class="contact section" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <div class="section-label">— Get In Touch</div>
+        <h2 class="section-title">Let's <em>Create</em><br />Together</h2>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>12, Anna Nagar, RS Puram<br />Coimbatore – 641 002</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <span>Mon–Sat: 8 AM – 9 PM<br />Sun: 10 AM – 6 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Phone / Email</label>
+              <input type="text" placeholder="+91 98xxx" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Service Needed</label>
+            <select>
+              <option value="">Select a service…</option>
+              <option>Xerox / Copying</option>
+              <option>Colour Printing</option>
+              <option>Scanning</option>
+              <option>Binding</option>
+              <option>Lamination</option>
+              <option>Bulk Order</option>
+              <option>Buy Printer / Machine</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your order — pages, format, deadline…" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-primary full form-submit">Send Enquiry ✦</button>
+          <div class="form-success" id="formSuccess">✓ Message sent! We'll call you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span>X</span>GPLUS-ENTERPRISES</div>
+        <p>Print Services, Printers & More</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Services</strong>
+          <a href="#">Xerox</a>
+          <a href="#">Digital Print</a>
+          <a href="#">Scanning</a>
+          <a href="#">Binding</a>
+        </div>
+        <div class="footer-col">
+          <strong>Shop</strong>
+          <a href="#shop">Laser Printers</a>
+          <a href="#shop">Inkjet Printers</a>
+          <a href="#shop">Multifunction</a>
+          <a href="#shop">Large Format</a>
+        </div>
+        <div class="footer-col">
+          <strong>Company</strong>
+          <a href="#">About</a>
+          <a href="#">Pricing</a>
+          <a href="#">Contact</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 GPLUS-ENTERPRISES. All rights reserved.</span>
+      <span>Crafted with precision ✦</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
